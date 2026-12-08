@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "min_engine_version": "0.2.4",
+  "min_engine_version": "0.2.5",
   "released_at": "2026-12-08T00:00:00Z",
-  "release_sequence": 59,
+  "release_sequence": 60,
   "products": {
     "mycroft": {
       "version": "0.4.4",
@@ -975,11 +975,6 @@
       "sha256": "37c043dec2741810d2516666f00afebdeca304c63fa2f9cc1241d3dbed675b0f"
     },
     {
-      "id": "spotlight-gemma4-12b-q4km",
-      "url": "https://huggingface.co/tomvaillant/gemma4-12b-spotlight-orchestrator-v5-GGUF/resolve/e7cd5ba3f0702974f89bf03e58582873de6d75b4/gemma-4-12b-spotlight-orchestrator-Q4_K_M.gguf",
-      "sha256": "ac7082f922f16b87bc3ac17a0b661060375a61553ab82ebbce917036d82e4560"
-    },
-    {
       "id": "gemma4-e4b-q4km",
       "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/0720adb23527c2cd5ea01d1db067cd960327fdac/gemma-4-E4B-it-Q4_K_M.gguf",
       "sha256": "519b9793ed6ce0ff530f1b7c96e848e08e49e7af4d57bb97f76215963a54146d",
@@ -1104,25 +1099,6 @@
     }
   ],
   "models": [
-    {
-      "id": "spotlight-gemma4-12b",
-      "display": "Gemma 4 12B — Spotlight tuned",
-      "hf_repo": "",
-      "ollama_tag": "",
-      "ollama_alias": "",
-      "quant": "",
-      "min_ram_gb": 24,
-      "tier": "local-12b",
-      "stop_tokens": null,
-      "backend": "llamacpp",
-      "artifact_id": "spotlight-gemma4-12b-q4km",
-      "filename": "gemma-4-12b-spotlight-orchestrator-Q4_K_M.gguf",
-      "products": [
-        "spotlight"
-      ],
-      "context_tokens": 40960,
-      "recommendation": "default"
-    },
     {
       "id": "gemma4-e4b-sidecar",
       "display": "Gemma 4 E4B RLM sidecar",
