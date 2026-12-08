@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "min_engine_version": "0.2.4",
-  "released_at": "2026-11-25T00:00:00Z",
-  "release_sequence": 58,
+  "released_at": "2026-12-08T00:00:00Z",
+  "release_sequence": 59,
   "products": {
     "mycroft": {
       "version": "0.4.4",
@@ -60,19 +60,19 @@
       "coming_soon": true
     },
     "spotlight": {
-      "version": "2.36.3",
+      "version": "2.36.4",
       "repo": "buriedsignals/spotlight",
-      "ref": "6caf265fc2716950ac2bd9d1fbf0a9a83e51d255",
+      "ref": "7fe2705f73e828d78c18bdd826d37282500e3824",
       "source": {
-        "url": "https://github.com/buriedsignals/spotlight/releases/download/v2.36.3/spotlight-6caf265fc2716950ac2bd9d1fbf0a9a83e51d255.tar.gz",
-        "sha256": "a48b8a03c429eeb848f803cf11671266e1f60a8da5e8a2fd20d38e06b5cfa7d8",
-        "size_bytes": 1584302,
-        "prefix": "spotlight-6caf265fc271"
+        "url": "https://github.com/buriedsignals/spotlight/releases/download/v2.36.4/spotlight-7fe2705f73e828d78c18bdd826d37282500e3824.tar.gz",
+        "sha256": "b56c27b365ffb70a062a2df5ba6adb6659544c74b6fe3ae2dc95182bcacf08b1",
+        "size_bytes": 1584736,
+        "prefix": "spotlight-7fe2705f73e8"
       },
       "entitlement": "spotlight.core",
       "install_contract": {
         "schema_version": "spotlight-install-contract/v1",
-        "source_commit": "6caf265fc2716950ac2bd9d1fbf0a9a83e51d255",
+        "source_commit": "7fe2705f73e828d78c18bdd826d37282500e3824",
         "digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "writer_mode": "engine_v2",
         "choice_schema": {
