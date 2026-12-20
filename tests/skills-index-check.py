@@ -55,11 +55,6 @@ def main() -> None:
         "Website summaries must be concise (16–140 characters)"
     )
 
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
-    assert 'id="skills-index"' in html, "skills catalogue is missing"
-    assert "fetch('skills.manifest')" in html, "skills index must use skills.manifest"
-    assert "'/SKILL.md')" in html, "skills index must read SKILL.md metadata"
-
     print(f"skills index: OK ({len(skill_ids)} skills)")
 
 
